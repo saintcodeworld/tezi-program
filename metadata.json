@@ -1,0 +1,5 @@
+{
+  "name": "Logistics Load Optimiser",
+  "description": "A smart logistics tool to minimize truck usage using 3D packing algorithms and AI-powered analysis. Supports Excel upload, OOG detection, and stackability logic.",
+  "requestFramePermissions": []
+}
